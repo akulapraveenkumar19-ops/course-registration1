@@ -1,0 +1,282 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Python Development Course</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+    .navbar {
+      transition: background-color 0.3s;
+      background-color: transparent;
+    }
+    .navbar.scrolled {
+      background-color: #343a40 !important;
+    }
+    .navbar .nav-link {
+      color: white !important;
+      font-weight: 500;
+    }
+    .navbar .nav-link:hover {
+      color: #ffc107 !important;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1515879218367-8466d910aaa4') no-repeat center center;
+      background-size: cover;
+      color: white;
+      padding: 140px 20px;
+      text-align: center;
+      position: relative;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+      z-index: 0;
+    }
+    .hero h1, .hero p, .hero a {
+      position: relative;
+      z-index: 1;
+    }
+    .course-card {
+      transition: transform 0.2s;
+    }
+    .course-card:hover {
+      transform: scale(1.05);
+    }
+    .section-title {
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top navbar-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Python Course</a>
+    <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="logo.html">logo</a></li>
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about page.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="course page.html">Courses</a></li>
+        <li class="nav-item"><a class="nav-link" href="login page for final project.html">Login</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact page.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <h1>Python Full Course</h1>
+  <p>Learn Python from Beginner to Advanced Level</p>
+  <a href="#register" class="btn btn-warning btn-lg mt-3">Register Now</a>
+</section>
+
+<!-- ABOUT -->
+<section class="container my-5">
+  <h2 class="text-center section-title">About the Course</h2>
+  <div class="row">
+    <div class="col-md-6">
+      <p class="lead">
+        This Python course teaches programming fundamentals, data structures, OOP, file handling, and real-world projects.
+        You will gain strong coding confidence step by step.
+      </p>
+    </div>
+    <div class="col-md-6">
+      <ul class="list-group">
+        <li class="list-group-item"><i class="bi bi-check-circle text-success"></i> Beginner Friendly</li>
+        <li class="list-group-item"><i class="bi bi-check-circle text-success"></i> Real Projects</li>
+        <li class="list-group-item"><i class="bi bi-check-circle text-success"></i> Lifetime Access</li>
+        <li class="list-group-item"><i class="bi bi-check-circle text-success"></i> Certificate Included</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- MODULES -->
+<section class="container my-5">
+  <h2 class="text-center section-title">Python Course Modules</h2>
+  <div class="row">
+
+    <div class="col-md-3">
+      <div class="card course-card">
+        <div class="card-body">
+          <h5>Python Basics</h5>
+          <p>Variables, Data Types, Input Output.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card course-card">
+        <div class="card-body">
+          <h5>Control Statements</h5>
+          <p>If Else, Loops, Break Continue.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card course-card">
+        <div class="card-body">
+          <h5>Functions</h5>
+          <p>Functions, Lambda, Recursion.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card course-card">
+        <div class="card-body">
+          <h5>OOP Python</h5>
+          <p>Class, Object, Inheritance.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- INSTRUCTOR -->
+<section class="container my-5">
+  <h2 class="text-center section-title">Meet Your Instructor</h2>
+  <div class="card text-center">
+    <img src="https://via.placeholder.com/200" class="card-img-top rounded-circle mx-auto mt-3" style="width:150px;">
+    <div class="card-body">
+      <h4>Python Trainer</h4>
+      <p>Experienced Python developer and trainer helping students master programming easily.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="container my-5">
+  <h2 class="text-center section-title">FAQ</h2>
+  <div class="accordion" id="faqAccordion">
+
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq1">
+          Do I need coding experience?
+        </button>
+      </h2>
+      <div id="faq1" class="accordion-collapse collapse show">
+        <div class="accordion-body">No. This course starts from basics.</div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">
+          Will I get certificate?
+        </button>
+      </h2>
+      <div id="faq2" class="accordion-collapse collapse">
+        <div class="accordion-body">Yes, after course completion.</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- REGISTER -->
+<section id="register" class="container my-5">
+  <h2 class="text-center section-title">Register Now</h2>
+  <form onsubmit="registerUser(event)">
+    <div class="mb-3">
+      <label class="form-label">Full Name</label>
+      <input type="text" class="form-control" id="name" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Email</label>
+      <input type="email" class="form-control" id="email" required>
+    </div>
+
+    <button type="submit" class="btn btn-primary w-100">Submit</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center py-3">
+  <p>© Python Course. All rights reserved.</p>
+</footer>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+// Navbar scroll effect
+window.addEventListener("scroll", function(){
+  let nav = document.querySelector(".navbar");
+  nav.classList.toggle("scrolled", window.scrollY > 50);
+});
+
+// Register form
+function registerUser(e){
+  e.preventDefault();
+  let name = document.getElementById("name").value;
+  alert("Welcome " + name + " to Python Course ");
+}
+
+// Navbar background change on scroll
+window.addEventListener("scroll", function () {
+  const navbar = document.querySelector(".navbar");
+  if (window.scrollY > 50) {
+    navbar.classList.add("scrolled");
+  } else {
+    navbar.classList.remove("scrolled");
+  }
+});
+
+// Welcome message on Home load
+window.onload = function () {
+  console.log("Welcome to Python Full Course");
+};
+
+// Registration form submission
+function registerUser(event) {
+  event.preventDefault();
+
+  const name = document.getElementById("name").value;
+  const email = document.getElementById("email").value;
+
+  if (name === "" || email === "") {
+    alert("Please fill all fields");
+    return;
+  }
+
+  // Save to Local Storage
+  localStorage.setItem("studentName", name);
+  localStorage.setItem("studentEmail", email);
+
+  alert("Welcome " + name + " 🎉\nYou have successfully registered for Python Course!");
+}
+
+// Show welcome message if user already registered
+const savedName = localStorage.getItem("studentName");
+if (savedName) {
+  console.log("Welcome back " + savedName);
+}
+
+
+</script>
+
+</body>
+</html>

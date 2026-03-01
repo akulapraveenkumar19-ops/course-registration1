@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI ML Course Landing</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+background:#f5f6fb;
+}
+
+/* NAVBAR */
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+color:#222;
+}
+
+.menu a{
+margin-left:25px;
+text-decoration:none;
+color:#555;
+font-weight:500;
+}
+
+.menu a:hover{
+color:#ff6a00;
+}
+
+/* HERO SECTION */
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:70px 8%;
+}
+
+/* LEFT TEXT */
+.hero-left{
+width:55%;
+}
+
+.badge{
+display:inline-block;
+background:#ffe8dc;
+padding:8px 18px;
+border-radius:30px;
+font-size:14px;
+margin-bottom:20px;
+}
+
+.hero-left h1{
+font-size:56px;
+line-height:1.2;
+color:#1d2433;
+}
+
+.gradient{
+background:linear-gradient(90deg,#7b3ff2,#ff6a00);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.orange{
+color:#ff6a00;
+}
+
+.hero-left p{
+margin-top:20px;
+color:#555;
+font-size:18px;
+}
+
+.buttons{
+margin-top:30px;
+}
+
+.btn-primary{
+background:linear-gradient(90deg,#6a5af9,#b14cff);
+border:none;
+padding:14px 28px;
+border-radius:10px;
+color:white;
+font-size:16px;
+margin-right:15px;
+cursor:pointer;
+}
+
+.btn-outline{
+background:white;
+border:2px solid #1d2433;
+padding:14px 28px;
+border-radius:10px;
+font-size:16px;
+cursor:pointer;
+}
+
+/* RIGHT FORM */
+.hero-right{
+width:38%;
+}
+
+.form-card{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 40px rgba(0,0,0,0.08);
+}
+
+.form-card h2{
+margin-bottom:10px;
+}
+
+.form-card p{
+color:#666;
+margin-bottom:20px;
+}
+
+.form-group{
+margin-bottom:15px;
+}
+
+.form-group input,
+.form-group select{
+width:100%;
+padding:12px;
+border-radius:10px;
+border:1px solid #ddd;
+font-size:15px;
+}
+
+.submit-btn{
+width:100%;
+background:#24b455;
+border:none;
+padding:14px;
+border-radius:12px;
+color:white;
+font-size:16px;
+margin-top:10px;
+cursor:pointer;
+}
+
+.submit-btn:hover{
+background:#1fa14b;
+}
+
+/* MOBILE */
+@media(max-width:900px){
+.hero{
+flex-direction:column;
+}
+.hero-left, .hero-right{
+width:100%;
+}
+.hero-left h1{
+font-size:40px;
+}
+.hero-right{
+margin-top:40px;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<div class="logo">Hersly</div>
+<div class="menu">
+    <a href="logo.html">Logo</a>
+<a href="index.html">Home</a>
+<a href="about page.html">About</a>
+<a href="course page.html">Courses</a>
+<a href="login page for final project.html">Login</a>
+<a href="contact.html">Contact</a>
+
+</div>
+</nav>
+
+<section class="hero">
+
+<!-- LEFT -->
+<div class="hero-left">
+
+<div class="badge">🔥 Limited Seats | Next Batch Starting Soon</div>
+
+<h1>
+Become a Job-Ready <br>
+<span class="gradient">AI/ML Engineer</span> in 
+<span class="orange">3 Months</span> + 1 Month <br>
+Real Internship!
+</h1>
+
+<p>
+Learn from industry experts, build real AI projects,
+and get placement support until you land your dream job.
+</p>
+
+<div class="buttons">
+<button class="btn-primary">Book My Free Call</button>
+<button class="btn-outline">Download Syllabus</button>
+</div>
+
+</div>
+
+<!-- RIGHT FORM -->
+<div class="hero-right">
+
+<div class="form-card">
+<h2>Book A Free Career Counseling</h2>
+<p>Talk to our experts about your AI Career</p>
+
+<form id="courseForm">
+
+<div class="form-group">
+<input type="text" id="name" placeholder="Enter your full name">
+</div>
+
+<div class="form-group">
+<input type="email" id="email" placeholder="Enter your email">
+</div>
+
+<div class="form-group">
+<input type="text" id="mobile" placeholder="Enter mobile number">
+</div>
+
+<div class="form-group">
+<select id="education">
+<option value="">Select qualification</option>
+<option>B.Tech</option>
+<option>M.Tech</option>
+<option>BSc</option>
+<option>MCA</option>
+</select>
+</div>
+
+<div class="form-group">
+<select id="profile">
+<option value="">Select current profile</option>
+<option>Student</option>
+<option>Working Professional</option>
+<option>Fresher</option>
+</select>
+</div>
+
+<button class="submit-btn">Book Free Slot</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<script>
+document.getElementById("courseForm").addEventListener("submit", function(e){
+e.preventDefault();
+
+let name = document.getElementById("name").value.trim();
+let email = document.getElementById("email").value.trim();
+let mobile = document.getElementById("mobile").value.trim();
+
+if(name === "" || email === "" || mobile === ""){
+alert("Please fill all required fields");
+return;
+}
+
+if(!/^[0-9]{10}$/.test(mobile)){
+alert("Enter valid 10 digit mobile number");
+return;
+}
+
+alert("Slot Booked Successfully!");
+this.reset();
+});
+</script>
+
+</body>
+</html>

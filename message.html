@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+  background:#f4f6f9;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar */
+.navbar{
+  background:#ffffff; 
+  box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo{
+  font-weight:bold;
+  color:#1f3c88;
+}
+
+/* Contact Box */
+.contact-box{
+  background:#fff;
+  padding:30px;
+  border-radius:10px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Input Style */
+.form-control{
+  border:2px solid #e0e0e0;
+  border-radius:6px;
+}
+
+.form-control:focus{
+  border-color:#0d6efd;
+  box-shadow:none;
+}
+
+/* Error Text */
+.error-text{
+  color:red;
+  font-size:14px;
+  display:none;
+}
+
+/* Submit Button */
+.btn-submit{
+  background:#0d6efd;
+  color:white;
+  padding:8px 25px;
+  border:none;
+  border-radius:6px;
+}
+
+.btn-submit:hover{
+  background:#0b5ed7;
+}
+
+/* Side Card */
+.side-card{
+  background:#fff;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <h4 class="logo">TOP 2% SCIENTISTS</h4>
+  </div>
+</nav>
+
+<!-- Main Section -->
+<div class="container mt-5">
+  <div class="row">
+
+    <!-- Contact Form -->
+    <div class="col-md-8">
+      <div class="contact-box">
+
+        <h4 class="mb-4">Contact Us</h4>
+
+        <form id="contactForm">
+
+          <!-- Name -->
+          <label>Name *</label>
+          <div class="row">
+            <div class="col-md-6">
+              <input type="text" class="form-control mb-2" id="firstName" placeholder="First">
+              <div class="error-text" id="firstErr">This field is required</div>
+            </div>
+            <div class="col-md-6">
+              <input type="text" class="form-control mb-2" id="lastName" placeholder="Last">
+              <div class="error-text" id="lastErr">This field is required</div>
+            </div>
+          </div>
+
+          <!-- Email -->
+          <label class="mt-3">Email *</label>
+          <input type="email" class="form-control mb-2" id="email" placeholder="Enter your email">
+          <div class="error-text" id="emailErr">This field is required</div>
+
+          <!-- Message -->
+          <label class="mt-3">Message</label>
+          <textarea class="form-control mb-3" rows="5" placeholder="Type your message here..."></textarea>
+
+          <button type="submit" class="btn-submit">Submit</button>
+
+        </form>
+
+      </div>
+    </div>
+
+
+
+  </div>
+</div>
+
+<script>
+const form = document.getElementById("contactForm");
+
+form.addEventListener("submit", function(e){
+  e.preventDefault();
+
+  let valid = true;
+
+  const first = document.getElementById("firstName");
+  const last = document.getElementById("lastName");
+  const email = document.getElementById("email");
+
+  if(first.value===""){
+    document.getElementById("firstErr").style.display="block";
+    valid=false;
+  }else{
+    document.getElementById("firstErr").style.display="none";
+  }
+
+  if(last.value===""){
+    document.getElementById("lastErr").style.display="block";
+    valid=false;
+  }else{
+    document.getElementById("lastErr").style.display="none";
+  }
+
+  if(email.value===""){
+    document.getElementById("emailErr").style.display="block";
+    valid=false;
+  }else{
+    document.getElementById("emailErr").style.display="none";
+  }
+
+  if(valid){
+    alert("Form Submitted Successfully!");
+    form.reset();
+  }
+});
+</script>
+
+</body>
+</html>

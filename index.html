@@ -1,0 +1,960 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hursley | Learning Platform</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+<style>
+body{
+  padding-top:80px;
+  font-family:'Segoe UI',sans-serif;
+  background:#f4f7fb;
+  color:#212529;
+}
+
+.navbar{
+  background:#1666f0 !important;
+}
+
+.navbar-brand,
+.navbar .nav-link{
+  color:#fff !important;
+  font-weight:500;
+}
+
+.navbar .nav-link:hover{
+  color:#ffd54f !important;
+}
+
+.hero{
+  min-height:70vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background:#ffffff;
+}
+
+.hero h1{
+  font-size:3rem;
+  font-weight:bold;
+}
+
+.hero span{
+  color:#1666f0;
+}
+
+.btn-warning{
+  background:#1666f0;
+  border:none;
+  color:#fff;
+}
+
+.btn-warning:hover{
+  background:#0d4ed8;
+}
+
+.course-card{
+  background:#ffffff;
+  border-radius:18px;
+  padding:20px;
+  box-shadow:0 12px 30px rgba(0,0,0,0.12);
+  transition:0.3s;
+}
+
+.course-card:hover{
+  transform:translateY(-6px);
+}
+
+.course-card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:15px;
+}
+
+.course-card h5{
+  color:#1666f0;
+}
+.counter{
+  font-size:2.5rem;
+  font-weight:bold;
+  color:#1666f0;
+}
+
+footer{
+  margin-top:60px;
+  padding:15px;
+  background:#1666f0;
+  color:#fff;
+  text-align:center;
+}
+
+.toast-box{
+  position:fixed;
+  bottom:30px;
+  right:30px;
+  background:#1666f0;
+  color:#fff;
+  padding:15px 20px;
+  border-radius:10px;
+  display:none;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI', sans-serif;
+}
+
+body{
+background:#f2f3f7;
+}
+
+/* MAIN SECTION */
+.tools-section{
+max-width:1200px;
+margin:60px auto;
+padding:60px 40px;
+border-radius:40px;
+background:linear-gradient(135deg,#0f1b2e,#1e2c46);
+color:white;
+}
+
+/* TITLE */
+.tools-header{
+text-align:center;
+margin-bottom:40px;
+}
+
+.tools-header h2{
+font-size:36px;
+margin-bottom:10px;
+}
+
+.tools-header p{
+color:#bfc7d5;
+}
+
+/* FILTER BUTTONS */
+.filters{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:15px;
+margin-bottom:40px;
+}
+
+.filter-btn{
+padding:10px 22px;
+border-radius:25px;
+border:1px solid rgba(255,255,255,0.2);
+background:transparent;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+.filter-btn.active,
+.filter-btn:hover{
+background:white;
+color:#1e2c46;
+}
+
+/* GRID */
+.tools-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+gap:20px;
+}
+
+/* CARD */
+.tool-card{
+background:white;
+border-radius:16px;
+padding:25px;
+text-align:center;
+color:#222;
+transition:0.3s;
+cursor:pointer;
+}
+
+.tool-card img{
+width:50px;
+margin-bottom:15px;
+}
+
+.tool-card:hover{
+transform:translateY(-8px);
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* CTA BAR */
+.cta-bar{
+position:fixed;
+bottom:0;
+left:0;
+width:100%;
+background:linear-gradient(90deg,#6a3cff,#b14cff);
+color:white;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.cta-buttons button{
+margin-left:15px;
+padding:10px 22px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+font-weight:600;
+}
+
+.download-btn{
+background:white;
+color:#6a3cff;
+}
+
+.apply-btn{
+background:#22c55e;
+color:white;
+}
+
+@media(max-width:768px){
+.cta-bar{
+flex-direction:column;
+gap:15px;
+text-align:center;
+}
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI', sans-serif;
+}
+
+body{
+background:#f3f4f8;
+}
+
+/* SECTION */
+.curriculum{
+max-width:1200px;
+margin:60px auto;
+padding:40px;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:40px;
+}
+
+.section-title h2{
+font-size:36px;
+margin-bottom:10px;
+}
+
+.section-title p{
+color:#666;
+}
+
+/* LAYOUT */
+.curriculum-box{
+display:flex;
+gap:30px;
+}
+
+/* LEFT MODULE LIST */
+.modules{
+width:30%;
+}
+
+.module-btn{
+width:100%;
+padding:18px;
+border:none;
+border-radius:12px;
+margin-bottom:15px;
+background:#eee;
+font-size:18px;
+text-align:left;
+cursor:pointer;
+transition:0.3s;
+}
+
+.module-btn.active{
+background:#243d63;
+color:white;
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* RIGHT CONTENT */
+.module-content{
+width:70%;
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 40px rgba(0,0,0,0.08);
+}
+
+.module-content h3{
+font-size:28px;
+margin-bottom:15px;
+}
+
+.badge{
+display:inline-block;
+background:#e3ecff;
+color:#3b5bdb;
+padding:6px 14px;
+border-radius:20px;
+margin-bottom:20px;
+}
+
+.points{
+margin-top:20px;
+}
+
+.point{
+margin-bottom:15px;
+font-size:17px;
+color:#444;
+}
+
+.point::before{
+content:"✔ ";
+color:#22c55e;
+font-weight:bold;
+}
+
+/* CTA BAR */
+.cta-bar{
+position:fixed;
+bottom:0;
+left:0;
+width:100%;
+background:linear-gradient(90deg,#6a3cff,#b14cff);
+color:white;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.cta-buttons button{
+margin-left:15px;
+padding:10px 22px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+font-weight:600;
+}
+
+.download-btn{
+background:white;
+color:#6a3cff;
+}
+
+.apply-btn{
+background:#22c55e;
+color:white;
+}
+
+/* MOBILE */
+@media(max-width:900px){
+.curriculum-box{
+flex-direction:column;
+}
+.modules, .module-content{
+width:100%;
+}
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI', sans-serif;
+}
+
+body{
+background:#f4f6fb;
+}
+
+/* SECTION */
+.cert-section{
+max-width:1200px;
+margin:60px auto;
+padding:40px;
+}
+
+/* TITLE */
+.title{
+text-align:center;
+margin-bottom:50px;
+}
+
+.title h2{
+font-size:38px;
+margin-bottom:10px;
+}
+
+.title p{
+color:#666;
+font-size:18px;
+}
+
+/* BOX */
+.cert-box{
+display:flex;
+gap:40px;
+background:linear-gradient(120deg,#eef2ff,#f5f7ff);
+padding:40px;
+border-radius:30px;
+}
+
+/* LEFT FEATURES */
+.features{
+width:50%;
+}
+
+.feature-card{
+display:flex;
+gap:20px;
+background:white;
+padding:22px;
+border-radius:16px;
+margin-bottom:25px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.icon{
+width:55px;
+height:55px;
+border-radius:14px;
+background:linear-gradient(135deg,#6a5af9,#9f4cff);
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:24px;
+}
+
+.feature-card h3{
+margin-bottom:8px;
+}
+
+.feature-card p{
+color:#555;
+}
+
+/* RIGHT CERT CARD */
+.cert-preview{
+width:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.cert-card{
+width:90%;
+background:white;
+padding:40px;
+border-radius:25px;
+box-shadow:0 15px 40px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.cert-logo{
+width:70px;
+height:70px;
+border-radius:50%;
+background:linear-gradient(135deg,#6a5af9,#9f4cff);
+margin:0 auto 20px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:28px;
+}
+
+.cert-card h2{
+margin-bottom:10px;
+}
+
+.cert-name{
+font-weight:bold;
+color:#243d63;
+margin:15px 0;
+font-size:20px;
+}
+
+/* CTA BAR */
+.cta-bar{
+position:fixed;
+bottom:0;
+left:0;
+width:100%;
+background:linear-gradient(90deg,#6a3cff,#b14cff);
+color:white;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.cta-buttons button{
+margin-left:15px;
+padding:10px 22px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+font-weight:600;
+}
+
+.download-btn{
+background:white;
+color:#6a3cff;
+}
+
+.apply-btn{
+background:#22c55e;
+color:white;
+}
+
+/* MOBILE */
+@media(max-width:900px){
+.cert-box{
+flex-direction:column;
+}
+.features, .cert-preview{
+width:100%;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Hursley</a>
+     <li class="nav-item d-flex align-items-left ms-4">
+        <span class="text-white fw-bold">
+          Next webinar starts in <span id="runTime">00:00:00:00</span>
+        </span>
+        <button class="btn btn-sm btn-light ms-3" onclick="showToast()">
+          <a href="register.html" class="text-decoration-none">Register for free</a>
+        </button>
+      </li>
+  
+    <ul class="navbar-nav ms-auto">
+      <li class="nav-item"><a class="nav-link" href="logo.html">Logo</a></li>
+      <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="about page.html">About</a></li>
+      <li class="nav-item"><a class="nav-link" href="course page.html">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="login page for final project.html">Login</a></li>
+          <li class="nav-item"><a class="nav-link" href="contect.html">Contact</a></li>
+          
+    </ul>
+  </div>
+ 
+</nav>
+ 
+<section class="hero">
+  <div>
+    <h1>Learn started <span id="typing"></span></h1>
+    <p class="fs-5 mt-3">Upgrade your skills with industry-ready courses</p>
+    <a href="registation for final fw.html" class="btn btn-warning btn-lg mt-3" onclick="showToast()">Get Started</a>
+  </div>
+</section>
+
+<div class="container text-center my-5">
+  <div class="row">
+    <div class="col-md-4">
+      <div class="counter" data-target="10k+"> 10</div>
+      <p>Students Trained</p>
+    </div>
+    <div class="col-md-4">
+      <div class="counter" data-target="22 LPA">22 LPA</div>
+      <p>highest package</p>
+    </div>
+    <div class="col-md-4">
+      <div class="counter" data-target="100+">100+</div>
+      <p>Hiring Partners</p>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<div class="container">
+  <h2 class="text-center fw-bold mb-4">Popular Courses</h2>
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="course-card tilt">
+        <img src="web.jpeg">
+        <h5 class="mt-3">Web Development</h5>
+        <p>HTML, CSS, JavaScript & Bootstrap</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="course-card tilt">
+        <img src="data.jpeg">
+        <h5 class="mt-3">Data Science</h5>
+        <p>Python, ML & Analytics</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="course-card tilt">
+        <img src="U">
+        <h5 class="mt-3">UI/UX Design</h5>
+        <p>Design Thinking & Prototyping</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+<div class="toast-box" id="toast">Welcome to Hursley </div>
+<section class="tools-section">
+
+<div class="tools-header">
+<h2>Tools Covered</h2>
+<p>Master 12+ Tools Directly from Top Industry Experts</p>
+</div>
+
+<div class="filters">
+<button class="filter-btn active" onclick="filterTools('all')">All Tools</button>
+<button class="filter-btn" onclick="filterTools('programming')">Programming</button>
+<button class="filter-btn" onclick="filterTools('ml')">Machine Learning</button>
+<button class="filter-btn" onclick="filterTools('dl')">Deep Learning</button>
+<button class="filter-btn" onclick="filterTools('genai')">Generative AI</button>
+</div>
+
+<div class="tools-grid" id="toolsGrid">
+
+<div class="tool-card" data-category="programming">
+<img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png">
+<h4>Python</h4>
+</div>
+
+<div class="tool-card" data-category="programming">
+<img src="https://cdn-icons-png.flaticon.com/512/919/919836.png">
+<h4>SQL</h4>
+</div>
+
+<div class="tool-card" data-category="ml">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/31/NumPy_logo_2020.svg">
+<h4>NumPy</h4>
+</div>
+
+<div class="tool-card" data-category="ml">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Pandas_logo.svg">
+<h4>Pandas</h4>
+</div>
+
+<div class="tool-card" data-category="ml">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg">
+<h4>Matplotlib</h4>
+</div>
+
+<div class="tool-card" data-category="dl">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Tensorflow_logo.svg">
+<h4>TensorFlow</h4>
+</div>
+
+<div class="tool-card" data-category="dl">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Keras_logo.svg">
+<h4>Keras</h4>
+</div>
+
+<div class="tool-card" data-category="dl">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/10/PyTorch_logo_icon.svg">
+<h4>PyTorch</h4>
+</div>
+
+<div class="tool-card" data-category="genai">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg">
+<h4>OpenAI</h4>
+</div>
+
+<div class="tool-card" data-category="genai">
+<img src="https://huggingface.co/front/assets/huggingface_logo.svg">
+<h4>Hugging Face</h4>
+</div>
+
+</div>
+
+</section>
+
+<!-- CTA BAR -->
+<div class="cta-bar">
+<div>
+<strong>Become an AI/ML Expert in Just 3 Months! </strong>
+ <li class="nav-item d-flex align-items-left ms-4">
+        <span class="text-white fw-bold">
+          Expires in: <span id="runTime">00:00:00</span>
+        </span><br>
+        <p>Offer ends soon!</p>
+      </li>
+</div>
+
+<div class="cta-buttons">
+<button class="download-btn">Download Syllabus</button>
+<button class="apply-btn">Apply Now</button>
+</div>
+</div>
+<section class="curriculum">
+
+<div class="section-title">
+<h2>Explore Our Industry-Aligned Curriculum</h2>
+<p>Master the tools used by top tech companies.</p>
+</div>
+
+<div class="curriculum-box">
+
+<!-- LEFT MODULES -->
+<div class="modules">
+<button class="module-btn active" onclick="showModule(1,this)">Module 1</button>
+<button class="module-btn" onclick="showModule(2,this)">Module 2</button>
+<button class="module-btn" onclick="showModule(3,this)">Module 3</button>
+<button class="module-btn" onclick="showModule(4,this)">Module 4</button>
+<button class="module-btn" onclick="showModule(5,this)">Module 5</button>
+<button class="module-btn" onclick="showModule(6,this)">Module 6</button>
+<button class="module-btn" onclick="showModule(7,this)">Module 7</button>
+</div>
+
+<!-- RIGHT CONTENT -->
+<div class="module-content" id="moduleContent">
+<h3>Introduction to AI & Python Basics</h3>
+<div class="badge">10 Hours • Beginner Friendly</div>
+
+<div class="points">
+<div class="point">Learn the fundamentals of AI and Python programming</div>
+<div class="point">Practice competitive programming with Python</div>
+<div class="point">Understand key data structures and functions</div>
+<div class="point">Gain insights into current industry trends</div>
+</div>
+</div>
+
+</div>
+
+</section>
+<section class="cert-section">
+
+<div class="title">
+<h2>🎓 Get Certified & Stand Out</h2>
+<p>Earn an industry-recognized certificate that validates your AI/ML expertise</p>
+</div>
+
+<div class="cert-box">
+
+<!-- LEFT FEATURES -->
+<div class="features">
+
+<div class="feature-card">
+<div class="icon">🏅</div>
+<div>
+<h3>Industry-Recognized Certificate</h3>
+<p>Receive an official certificate recognized by top companies across India.</p>
+</div>
+</div>
+
+<div class="feature-card">
+<div class="icon">🛡</div>
+<div>
+<h3>Verified & Authentic</h3>
+<p>Each certificate comes with unique verification ID for authenticity.</p>
+</div>
+</div>
+
+<div class="feature-card">
+<div class="icon">📈</div>
+<div>
+<h3>Boost Your Career Prospects</h3>
+<p>Add certificate to resume and LinkedIn to stand out from others.</p>
+</div>
+</div>
+
+</div>
+
+<!-- RIGHT CERTIFICATE -->
+<div class="cert-preview">
+
+<div class="cert-card">
+
+<div class="cert-logo">🏅</div>
+
+<h2>Certificate of Completion</h2>
+<p>AI/ML Professional Program</p>
+
+<hr style="margin:20px 0">
+
+<p>This is to certify that</p>
+
+<div class="cert-name" id="studentName">[Your Name]</div>
+
+<p>has successfully completed the program</p>
+
+<h3>AI/ML + GenAI Course</h3>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<footer>
+  <p>&copy; <span id="year"></span> hursley.co | All rights reserved</p>
+</footer>
+<script>
+// Typing Effect
+const words = ["Smart", "Faster", "Better"];
+let i=0,j=0,isDeleting=false;
+const typing=document.getElementById("typing");
+
+function typeEffect(){
+  const current=words[i%words.length];
+  typing.textContent=isDeleting
+    ? current.substring(0,--j)
+    : current.substring(0,++j);
+
+  if(!isDeleting && j===current.length) setTimeout(()=>isDeleting=true,800);
+  if(isDeleting && j===0){isDeleting=false;i++;}
+  setTimeout(typeEffect,120);
+}
+typeEffect();
+
+
+// Counter Animation
+document.querySelectorAll(".counter[data-target]").forEach(counter=>{
+  const update=()=>{
+    const target=+counter.dataset.target;
+    const value=+counter.innerText.replace("+","");
+    const inc=target/100;
+
+    if(value<target){
+      counter.innerText=Math.ceil(value+inc);
+      setTimeout(update,20);
+    }else{
+      counter.innerText=target;
+    }
+  };
+  update();
+});
+
+// Session Running Time
+let seconds = 0;
+
+function formatTime(sec){
+  let h = Math.floor(sec/3600);
+  let m = Math.floor((sec%3600)/60);
+  let s = sec%60;
+  return `${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+}
+
+setInterval(()=>{
+  seconds++;
+  document.getElementById("runTime").innerText = formatTime(seconds);
+},1000);
+
+// Toast
+function showToast(){
+  const toast=document.getElementById("toast");
+  toast.style.display="block";
+  setTimeout(()=>toast.style.display="none",3000);
+}
+
+// Footer Year
+document.getElementById("year").innerText=new Date().getFullYear();
+function filterTools(category){
+let cards = document.querySelectorAll(".tool-card");
+let buttons = document.querySelectorAll(".filter-btn");
+
+buttons.forEach(btn => btn.classList.remove("active"));
+event.target.classList.add("active");
+
+cards.forEach(card=>{
+if(category === "all" || card.dataset.category === category){
+card.style.display = "block";
+}else{
+card.style.display = "none";
+}
+});
+}
+function showModule(num, el){
+
+let buttons = document.querySelectorAll(".module-btn");
+buttons.forEach(btn=>btn.classList.remove("active"));
+el.classList.add("active");
+
+let content = document.getElementById("moduleContent");
+
+let modules = {
+1:{
+title:"Introduction to AI & Python Basics",
+time:"10 Hours • Beginner Friendly",
+points:[
+"Learn the fundamentals of AI and Python programming",
+"Practice competitive programming with Python",
+"Understand key data structures and functions",
+"Gain insights into current industry trends"
+]
+},
+2:{
+title:"Data Analysis & Visualization",
+time:"12 Hours",
+points:[
+"Work with NumPy and Pandas",
+"Data cleaning techniques",
+"Matplotlib visualization",
+"Mini data analysis project"
+]
+},
+3:{
+title:"Machine Learning Fundamentals",
+time:"18 Hours",
+points:[
+"Supervised and Unsupervised learning",
+"Regression and Classification",
+"Model evaluation",
+"Real ML case studies"
+]
+}
+};
+
+let m = modules[num] || modules[1];
+
+content.innerHTML = `
+<h3>${m.title}</h3>
+<div class="badge">${m.time}</div>
+<div class="points">
+${m.points.map(p=>`<div class="point">${p}</div>`).join("")}
+</div>
+`;
+
+}
+
+
+
+</script>
+</body>
+</html>

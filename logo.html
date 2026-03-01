@@ -1,0 +1,209 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Online Course Registration</title>
+<style>
+    *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI;
+}
+
+body{
+height:100vh;
+}
+
+/* Navbar */
+header{
+display:flex;
+justify-content:space-between;
+padding:15px 40px;
+background:rgba(0,0,0,0.2);
+color:white;
+position:fixed;
+width:100%;
+z-index:10;
+}
+
+header nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+
+/* Hero Section */
+.hero{
+height:100vh;
+background:linear-gradient(120deg,#4facfe,#00f2fe);
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.content h1{
+font-size:40px;
+}
+
+.content p{
+margin-top:10px;
+color:#e0f2ff;
+}
+
+.buttons{
+margin-top:30px;
+}
+
+
+
+.teacher{
+background:#4f46e5;
+}
+
+.student{
+background:#ec4899;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+/* Popup */
+.loginModal{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+}
+
+.loginBox{
+background:white;
+width:320px;
+padding:30px;
+border-radius:10px;
+margin:120px auto;
+text-align:center;
+}
+
+.loginBox input{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+.loginBtn{
+background:#4facfe;
+width:100%;
+}
+
+.close{
+float:right;
+cursor:pointer;
+font-size:22px;
+}
+.student{
+background:#ec4899;
+width:20%;
+border:none;
+}
+
+.student:hover{
+background:#db2777;
+}
+.teacher{
+background:#4f46e5;
+width:20%;
+border:none;
+}
+.teacher:hover{
+background:#4338ca; 
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<header>
+    <div class="logo">Hursley</div>
+    <nav>
+        <a href="logo.html">logo</a>
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="about.html">About</a>
+        <a href="contect.html">Contact</a>
+
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="content">
+        <h1>ONLINE COURSE REGISTRATION</h1>
+        <p>Hassle Free Course Registration System</p>
+
+        <div class="buttons">
+            <button class="teacher" onclick="openLogin('')">
+               TRY FOR FREE
+            </button>
+
+            <button class="student" onclick="openLogin('')">
+                LOGIN AS STUDENT
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Login Popup -->
+<div class="loginModal" id="loginModal">
+    <div class="loginBox">
+        <span class="close" onclick="closeLogin()">×</span>
+        <h2 id="loginTitle">Login</h2>
+
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+
+        <button class="loginBtn" onclick="loginUser()">Login</button>
+    </div>
+</div>
+
+<script>
+    let userType = "";
+
+function openLogin(type){
+    userType = type;
+    document.getElementById("loginModal").style.display = "block";
+    document.getElementById("loginTitle").innerText =
+        "Login as " + type.toUpperCase();
+}
+
+function closeLogin(){
+    document.getElementById("loginModal").style.display = "none";
+}
+
+function loginUser(){
+
+    let user = document.getElementById("username").value;
+    let pass = document.getElementById("password").value;
+
+    if(user === "" || pass === ""){
+        alert("Enter username and password");
+        return;
+    }
+
+    if(userType === "student"){
+        window.location = "student.html";
+    }
+    else{
+        window.location = "index.html";
+    }
+}
+
+</script>
+</body>
+</html>
